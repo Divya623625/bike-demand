@@ -7,3 +7,7 @@ Predicts hourly bike rentals using XGBoost.
 - Limitations: tested with recorded weather; errors rise around holidays
 
 Data: UCI Bike Sharing Dataset (Fanaee-T, 2013), CC BY 4.0
+
+**Live demo:** https://bike-demand-9eb9invz2hormhxfgnm8j8.streamlit.app/
+
+The online version shows the dashboard only. The API and monitoring run locally.
