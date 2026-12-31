@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+xgboost
+fastapi
+uvicorn
+streamlit
+requests
+sqlalchemy
+psycopg2-binary
